@@ -20,4 +20,4 @@ Dataset resultant de l'extracció.
 Directori amb les imatges obtingues de l'extracció.
 
 ##### doc/victorespinosa_CVD_PRAC1.pdf
-Document PDF amb les respostes de la práctica.
+Document PDF amb les respostes de la pràctica.
